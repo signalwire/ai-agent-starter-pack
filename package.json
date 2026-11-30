@@ -22,7 +22,7 @@
     "node-fetch": "^3.3.2",
     "open": "^10.0.3",
     "signalwireml": "^0.0.7",
-    "ws": "^8.17.1",
+    "ws": "^8.21.0",
     "follow-redirects": "^1.15.6"
   }
 }
